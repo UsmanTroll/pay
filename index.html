@@ -1,0 +1,4 @@
+<script>
+var p = new URLSearchParams(location.search);
+location.href = "litecoin:" + p.get("a") + "?amount=" + p.get("m");
+</script>

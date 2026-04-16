@@ -1,4 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Pay</title>
+</head>
+<body style="margin:0;display:flex;justify-content:center;align-items:center;height:100vh;background:#111;font-family:sans-serif;">
+<a id="btn" style="padding:20px 40px;background:#345;color:#fff;text-decoration:none;border-radius:12px;font-size:20px;">⚡ Wallet öffnen</a>
 <script>
-var p = new URLSearchParams(location.search);
-location.href = "litecoin:" + p.get("a") + "?amount=" + p.get("m");
+var p=new URLSearchParams(location.search);
+var uri="litecoin:"+p.get("a")+"?amount="+p.get("m");
+document.getElementById("btn").href=uri;
+location.href=uri;
 </script>
+</body>
+</html>
